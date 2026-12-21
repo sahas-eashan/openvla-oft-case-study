@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+finetuning/.runtime/
+finetuning/cache/
+finetuning/checkpoints/
+finetuning/config/libero/
+finetuning/config/lora-goal-multitask.json
+finetuning/data/
+finetuning/logs/
+finetuning/manifests/
+finetuning/outputs/
+finetuning/runtime/
+finetuning/src/
+MUJOCO_LOG.TXT

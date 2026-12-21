@@ -1,0 +1,17 @@
+# Compatibility baseline for the upstream OFT transformer fork.
+torch==2.2.0
+torchvision==0.17.0
+torchaudio==2.2.0
+transformers==4.40.1
+peft==0.11.1
+timm==0.9.10
+tokenizers==0.19.1
+numpy==1.26.4
+tensorflow==2.15.0
+tensorflow-datasets==4.9.3
+tensorflow-metadata==1.15.0
+protobuf==3.20.3
+robosuite==1.4.1
+mujoco==2.3.7
+numba==0.59.1
+bitsandbytes==0.43.1

@@ -1,0 +1,26 @@
+{
+  "project": "OpenVLA-OFT LoRA versus QLoRA",
+  "repositories": {
+    "openvla-oft": {
+      "url": "https://github.com/moojink/openvla-oft.git",
+      "revision": "e4287e94541f459edc4feabc4e181f537cd569a8"
+    },
+    "LIBERO": {
+      "url": "https://github.com/Lifelong-Robot-Learning/LIBERO.git",
+      "revision": "8f1084e3132a39270c3a13ebe37270a43ece2a01"
+    }
+  },
+  "dataset": {
+    "repo_id": "openvla/modified_libero_rlds",
+    "revision": "6ce6aaaaabdbe590b1eef5cd29c0d33f14a08551",
+    "suites": [
+      "libero_spatial_no_noops",
+      "libero_goal_no_noops"
+    ]
+  },
+  "baseline": {
+    "repo_id": "moojink/openvla-7b-oft-finetuned-libero-spatial",
+    "cached_revision": "6d0231af0e48c5985f1ff86908f4674b84bc049b",
+    "existing_cache": "~/.cache/huggingface/hub"
+  }
+}

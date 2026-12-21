@@ -39,6 +39,10 @@ QLoRA reduced peak training memory by **36%**, with updates taking **1.56 times 
 
 The checkpoint run and fine-tuning table describe LIBERO experiments.
 
+## Code and rollout videos
+
+The [fine-tuning code](finetuning/) includes the shared trainer, the BF16 LoRA, QLoRA and QPiSSA entry points, and the LIBERO evaluators. The [six rollout clips](results/rollout-videos/) compare the same initial state for a drawer task and a bottle placement task across all three methods. The clips include failed trials.
+
 ## Benchmark records
 
 The [Spatial trial results](results/libero-spatial.csv) and [Goal results by task](results/libero-goal.csv) are small exports from the recorded runs. Sum the success counts with standard Python:
