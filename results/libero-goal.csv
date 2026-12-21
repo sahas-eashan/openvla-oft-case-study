@@ -1,0 +1,31 @@
+method,task_id,instruction,successes,trials
+BF16 LoRA,0,open the middle drawer of the cabinet,1,3
+BF16 LoRA,1,put the bowl on the stove,3,3
+BF16 LoRA,2,put the wine bottle on top of the cabinet,3,3
+BF16 LoRA,3,open the top drawer and put the bowl inside,1,3
+BF16 LoRA,4,put the bowl on top of the cabinet,2,3
+BF16 LoRA,5,push the plate to the front of the stove,3,3
+BF16 LoRA,6,put the cream cheese in the bowl,3,3
+BF16 LoRA,7,turn on the stove,3,3
+BF16 LoRA,8,put the bowl on the plate,3,3
+BF16 LoRA,9,put the wine bottle on the rack,3,3
+4-bit QLoRA,0,open the middle drawer of the cabinet,3,3
+4-bit QLoRA,1,put the bowl on the stove,3,3
+4-bit QLoRA,2,put the wine bottle on top of the cabinet,3,3
+4-bit QLoRA,3,open the top drawer and put the bowl inside,2,3
+4-bit QLoRA,4,put the bowl on top of the cabinet,3,3
+4-bit QLoRA,5,push the plate to the front of the stove,3,3
+4-bit QLoRA,6,put the cream cheese in the bowl,3,3
+4-bit QLoRA,7,turn on the stove,3,3
+4-bit QLoRA,8,put the bowl on the plate,3,3
+4-bit QLoRA,9,put the wine bottle on the rack,3,3
+4-bit QPiSSA,0,open the middle drawer of the cabinet,3,3
+4-bit QPiSSA,1,put the bowl on the stove,3,3
+4-bit QPiSSA,2,put the wine bottle on top of the cabinet,3,3
+4-bit QPiSSA,3,open the top drawer and put the bowl inside,1,3
+4-bit QPiSSA,4,put the bowl on top of the cabinet,3,3
+4-bit QPiSSA,5,push the plate to the front of the stove,3,3
+4-bit QPiSSA,6,put the cream cheese in the bowl,3,3
+4-bit QPiSSA,7,turn on the stove,3,3
+4-bit QPiSSA,8,put the bowl on the plate,3,3
+4-bit QPiSSA,9,put the wine bottle on the rack,0,3
